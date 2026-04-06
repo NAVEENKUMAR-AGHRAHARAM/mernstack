@@ -19,13 +19,8 @@ connectDB();
 
 const app = express();
 
-// CORS for Frontend
-app.use(
-  cors({
-    origin: 'http://localhost:5173', // Vite default port
-    credentials: true, // required for cookies
-  })
-);
+// ✅ FIXED CORS (allows all for now)
+app.use(cors());
 
 // Body parser middleware
 app.use(express.json());
